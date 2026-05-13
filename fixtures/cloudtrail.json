@@ -1,0 +1,1 @@
+[{"eventTime":"2026-05-10T12:30:00Z","eventName":"CreateUser","eventSource":"iam.amazonaws.com","userIdentity":{"arn":"arn:aws:iam::1234:user/attacker"},"recipientAccountId":"1234","requestParameters":{"userName":"backdoor"}}]

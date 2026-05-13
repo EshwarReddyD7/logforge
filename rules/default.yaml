@@ -1,0 +1,24 @@
+- id: 2001
+  name: LSASS access (credential dumping)
+  source: sysmon
+  selection: { event_id: 10, image: "*lsass.exe" }
+  technique: T1003.001
+  severity: high
+- id: 2002
+  name: Registry run key persistence
+  source: sysmon
+  selection: { event_id: 13, image: "*\\Run*" }
+  technique: T1547.001
+  severity: medium
+- id: 2003
+  name: Suspicious AWS IAM user creation
+  source: cloudtrail
+  selection: { event_id: CreateUser }
+  technique: T1136.003
+  severity: high
+- id: 2004
+  name: Auditd exec of suspicious binary
+  source: auditd
+  selection: { event_id: EXECVE, image: "*nc" }
+  technique: T1059
+  severity: medium
